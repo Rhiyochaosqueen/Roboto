@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboTech – Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- OPENING PAGE -->
+<header class="opening" id="home">
+    <div class="opening-content">
+        <p class="small-title">THE FUTURE IS HERE</p>
+        <h1>Welcome to <span>RoboTech</span></h1>
+        <p>Discover the World of Robotics</p>
+        <a href="#main" class="start-btn">Start Exploring →</a>
+    </div>
+    <div class="robot-symbol">🤖</div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="robots.html">Robots</a>
+    <a href="#learn">Learn More</a>
+    <a href="#about">About Robots</a>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main id="main">
+
+    <section class="intro" id="about">
+        <div class="intro-text">
+            <h2>Discover the World of Robotics</h2>
+            <p>
+                RoboTech is a place to explore robots, technology
+                and smart machines. Robots help people in many
+                different areas of life.
+            </p>
+
+            <p class="future">
+                <b><i><u>Build the Future</u></i></b> –
+                Every great robot begins with an idea.
+            </p>
+        </div>
+
+        <img src="images/robot1.jpg" alt="Industrial robots"
+             class="robot-image">
+    </section>
+
+    <!-- ROBOT STEPS -->
+    <section class="lists" id="learn">
+
+        <div class="list-card">
+            <h3>STEPS TO BUILD A ROBOT</h3>
+            <ol>
+                <li>Plan a design</li>
+                <li>Assemble parts</li>
+                <li>Test the robot</li>
+            </ol>
+        </div>
+
+        <div class="list-card">
+            <h3>ROBOT COMPONENTS</h3>
+            <ul>
+                <li>Sensors</li>
+                <li>Motors</li>
+                <li>Controllers</li>
+            </ul>
+        </div>
+
+        <img src="images/robot2.jpg" alt="Robot in everyday life"
+             class="robot-image second-image">
+
+    </section>
+
+    <!-- MORE INFORMATION -->
+    <section class="about-section">
+        <h2>Technology of Tomorrow</h2>
+        <p>
+            Robotics is changing the world. Robots are used
+            in factories, hospitals, schools and homes.
+            They make many tasks easier and faster.
+        </p>
+    </section>
+
+    <!-- WIKIPEDIA -->
+    <section class="wiki-section">
+        <h2>Want to Learn More?</h2>
+        <p>Explore more information about robotics on Wikipedia.</p>
+        <a href="https://en.wikipedia.org/wiki/Robotics"
+           target="_blank" class="wiki-btn">
+           Explore Wikipedia ↗
+        </a>
+    </section>
+
+    <!-- END -->
+    <footer>
+        <p>© 2026 RoboTech | Exploring the Future</p>
+        <button class="end-btn" onclick="showThanks()">
+            END ✦
+        </button>
+    </footer>
+
+</main>
+
+<!-- THANKS MESSAGE -->
+<div class="thanks-screen" id="thanksScreen">
+    <div class="thanks-card">
+        <div class="thanks-icon">✦</div>
+        <h1>Thanks for attention!</h1>
+        <p>Thank you for exploring the world of RoboTech.</p>
+        <button onclick="closeThanks()">Back to Website</button>
+    </div>
+</div>
+
+<script>
+function showThanks() {
+    document.getElementById("thanksScreen").style.display = "flex";
+}
+
+function closeThanks() {
+    document.getElementById("thanksScreen").style.display = "none";
+}
+</script>
+
+</body>
+</html>
